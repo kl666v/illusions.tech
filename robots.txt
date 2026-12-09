@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kl666v.github.io/sitemap.xml

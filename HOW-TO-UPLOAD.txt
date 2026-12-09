@@ -1,0 +1,34 @@
+ILLUSIONS TECH - HOW TO PUT THE NEW SITE LIVE
+=============================================
+
+WHY GOOGLE SHOWS "GitHub Pages documentation" + NO LOGO
+Google only takes the site name and favicon from the ROOT of a host
+(kl666v.github.io/), never from a sub-folder like /illusions.tech/.
+Your site lives in a sub-folder, so Google uses whatever is at the root.
+Also, Google can't read a favicon that is embedded as base64 - it needs a real file.
+
+STEP 1 - Put the site at the root
+  1. On GitHub create a repository named exactly:  kl666v.github.io
+     (if it already exists, open it and delete what's inside)
+  2. Upload EVERYTHING from this zip to it (not the "old-repo-redirect" folder).
+  3. Settings > Pages > Source: "Deploy from a branch" > main / root > Save.
+  4. Your site is now https://kl666v.github.io/
+     ROUTEFLOW still works at https://kl666v.github.io/routeflow
+
+STEP 2 - Redirect the old address
+  In your old "illusions.tech" repository, replace index.html with the one
+  inside the "old-repo-redirect" folder. Old links and Google move to the new address.
+
+STEP 3 - Tell Google
+  1. Go to https://search.google.com/search-console and add https://kl666v.github.io/
+  2. Sitemaps > submit:  sitemap.xml
+  3. URL Inspection > paste https://kl666v.github.io/ > "Request indexing"
+  Name and favicon usually update within a few days to a few weeks.
+
+BEST UPGRADE (optional): buy your own domain, e.g. illusionstech.gr
+  Then replace "https://kl666v.github.io/" in index.html, robots.txt and sitemap.xml
+  with your new domain, and set it under Settings > Pages > Custom domain.
+
+EDITING LATER
+  Websites list and NFC images are at the top of the <script> in index.html
+  (WEBSITES = [...] and NFC_IMAGES = [...]) - just add a line.
